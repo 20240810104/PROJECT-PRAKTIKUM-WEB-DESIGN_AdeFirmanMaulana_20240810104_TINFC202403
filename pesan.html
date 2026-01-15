@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Pemesanan Kamar</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Form Pemesanan Kamar</h1>
+</header>
+<div class="container">
+<div class="card" style="max-width:500px;margin:auto">
+<form onsubmit="return pesanKamar()">
+<label>Nama Konsumen</label>
+<input type="text" id="nama" required>
+
+
+<label>Jenis Kamar</label>
+<select id="kamar" required style="width:100%;padding:8px;margin:5px 0">
+<option value="">-- Pilih Kamar --</option>
+<option>Standard Room</option>
+<option>Deluxe Room</option>
+<option>Suite Room</option>
+</select>
+
+
+<label>Tanggal Check-in</label>
+<input type="date" id="checkin" required>
+
+
+<label>Tanggal Check-out</label>
+<input type="date" id="checkout" required>
+
+
+<label>Metode Pembayaran</label>
+<select id="bayar" required style="width:100%;padding:8px;margin:5px 0">
+<option value="">-- Pilih Pembayaran --</option>
+<option>Transfer Bank</option>
+<option>E-Wallet</option>
+<option>Bayar di Tempat</option>
+</select>
+
+
+<button type="submit">Pesan Kamar</button>
+</form>
+</div>
+</div>
+
+
+<script>
+function pesanKamar(){
+alert('Pemesanan berhasil (simulasi)');
+return false;
+}
+</script>
+</body>
+</html>
